@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Light Residences",
+        "address": [
+            "EDSA Cor Madison St",
+            "Brgy Barangka Ilaya",
+            "Mandaluyong City"
+        ],
+        "features": []
+    },
+    {
+        "name": "SM Aura Premier",
+        "address": [
+            "26th St Cor. Mc Kinley",
+            "Parkway Brgy Fort Bonifacio",
+            "Global City Taguig City 1630"
+        ],
+        "features": ["Atmos", "Director's Club", "IMAX"]
+    },
+    {
+        "name": "SM CDO Downtown Premier",
+        "address": [
+            "CM Recto Ave Cor Osmeña St",
+            "Brgy 24 Pob",
+            "Cagayan Misamis Oriental"
+        ],
+        "features": ["Director's Club", "Large Screen Format"]
+    },
+    {
+        "name": "SM Center Angono",
+        "address": [
+            "Manila East Road",
+            "Brgy San Isidro, 1930",
+            "Angono Rizal"
+        ],
+        "features": []
+    },
+    {
+        "name": "SM City Bacolod",
+        "address": [
+            "Luzuriaga Street",
+            "Reclamation Area",
+            "Bacolod City"
+        ],
+        "features": ["Large Screen Format"]
+    },
+    {
+        "name": "SM City Cebu",
+        "address": [
+            "Juan Luna Ave. cor. Cabahug and Kaohsiung St.",
+            "North Reclamation Area",
+            "Cebu City"
+        ],
+        "features": ["IMAX", "Director's Club"]
+    }
+] 

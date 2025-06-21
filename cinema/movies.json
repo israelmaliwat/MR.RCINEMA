@@ -1,0 +1,128 @@
+{
+    "now_showing": [
+        {
+            "title": "How To Train Your Dragon",
+            "poster": "movie1.png",
+            "rating": "PG",
+            "genre": ["Comedy", "Drama", "Family", "Action", "Fantasy", "Adventure"],
+            "director": "Dean DeBlois",
+            "cast": ["Mason Thames", "Nico Parker", "Gerard Butler"],
+            "description": "A young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself. As an ancient threat endangers both Vikings and dragons alike on the isle of Berk, the friendship between Hiccup, an inventive Viking, and Toothless, a Night Fury dragon, becomes the key to both species forging a new future together.",
+            "trailer": "https://www.youtube.com/watch?v=22w7z_lT6YM",
+            "formats": ["2D", "3D"],
+            "schedules": ["10:00 AM", "1:00 PM", "4:00 PM", "7:00 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        },
+        {
+            "title": "Lilo & Stitch",
+            "poster": "movie2.png",
+            "rating": "G",
+            "genre": ["Comedy", "Drama", "Family", "Action", "Fantasy", "Adventure", "Sci-Fi"],
+            "director": "Dean Fleischer Camp",
+            "cast": ["Hannah Waddingham", "Tia Carrere", "Billy Magnussen"],
+            "description": "Live-action remake of Disney's animated classic about a young Hawaiian girl who adopts an unusual pet that turns out to be an extraterrestrial fugitive. Together they learn about family, friendship, and acceptance.",
+            "trailer": "https://www.youtube.com/watch?v=VWqJifMMgZE",
+            "formats": ["2D"],
+            "schedules": ["11:00 AM", "2:00 PM", "5:00 PM", "8:00 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        },
+        {
+            "title": "Ballerina",
+            "poster": "movie3.png",
+            "rating": "PG-13",
+            "genre": ["Action", "Thriller", "Drama"],
+            "director": "Len Wiseman",
+            "cast": ["Ana de Armas", "Keanu Reeves", "Lance Reddick"],
+            "description": "A young female assassin seeks revenge against those who murdered her family. Trained in ballet and deadly combat, she must navigate the dangerous underworld of international espionage.",
+            "trailer": "https://www.youtube.com/watch?v=0FSwsrFpkbw",
+            "formats": ["2D", "IMAX"],
+            "schedules": ["10:30 AM", "1:30 PM", "4:30 PM", "7:30 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        },
+        {
+            "title": "Only We Know",
+            "poster": "movie4.png",
+            "rating": "R-16",
+            "genre": ["Thriller", "Mystery", "Drama"],
+            "director": "Sarah Polley",
+            "cast": ["Florence Pugh", "Cillian Murphy", "Olivia Colman"],
+            "description": "A psychological thriller about a group of childhood friends bound by a terrible secret. When one of them disappears 20 years later, the remaining friends must confront their shared past.",
+            "trailer": "https://www.youtube.com/watch?v=1uHPLrgurX8",
+            "formats": ["2D"],
+            "schedules": ["12:00 PM", "3:00 PM", "6:00 PM", "9:00 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        },
+        {
+            "title": "Flower Girl",
+            "poster": "movie5.png",
+            "rating": "PG",
+            "genre": ["Romance", "Comedy", "Drama"],
+            "director": "Paul Feig",
+            "cast": ["Sandra Oh", "Awkwafina", "Henry Golding"],
+            "description": "A quirky romantic comedy about a struggling florist who accidentally becomes involved in a series of wedding mishaps while trying to hide her growing feelings for the groom's brother.",
+            "trailer": "https://www.youtube.com/watch?v=xmC5yZiLE-o",
+            "formats": ["2D"],
+            "schedules": ["11:30 AM", "2:30 PM", "5:30 PM", "8:30 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        },
+        {
+            "title": "Dangerous Animals",
+            "poster": "movie6.png",
+            "rating": "R-13",
+            "genre": ["Horror", "Thriller"],
+            "director": "James Wan",
+            "cast": ["Jessica Henwick", "Daniel Kaluuya", "Lupita Nyong'o"],
+            "description": "A group of wildlife photographers find themselves trapped in a remote jungle preserve where the animals have begun hunting humans in coordinated attacks.",
+            "trailer": "https://www.youtube.com/watch?v=WR2btzjmmuc",
+            "formats": ["2D", "4DX"],
+            "schedules": ["10:00 AM", "1:00 PM", "4:00 PM", "7:00 PM", "10:00 PM"],
+            "dates": ["2025-05-01", "2025-05-02", "2025-05-03"]
+        }
+    ],
+    "coming_soon": [
+        {
+            "title": "28 Years Later",
+            "poster": "movie7.png",
+            "rating": "R-16",
+            "genre": ["Horror", "Thriller", "Sci-Fi"],
+            "director": "Danny Boyle",
+            "cast": ["Cillian Murphy", "Naomie Harris", "Rose Byrne"],
+            "description": "Sequel to the iconic zombie horror film, set nearly three decades after the original outbreak, following a new generation dealing with the consequences of the rage virus.",
+            "trailer": "https://www.youtube.com/watch?v=is2meozrnx0",
+            "release_date": "2025-06-15"
+        },
+        {
+            "title": "Elio",
+            "poster": "movie8.png",
+            "rating": "PG",
+            "genre": ["Animation", "Adventure", "Comedy"],
+            "director": "Adrian Molina",
+            "cast": ["Jacob Tremblay", "America Ferrera", "Michael Peña"],
+            "description": "Pixar's new animated adventure about an 11-year-old boy who becomes Earth's ambassador to aliens after being mistakenly beamed up to the Communiverse.",
+            "trailer": "https://www.youtube.com/watch?v=is2meozrnx0",
+            "release_date": "2025-06-21"
+        },
+        {
+            "title": "Kung Fu Panda 4",
+            "poster": "movie9.png",
+            "rating": "PG",
+            "genre": ["Animation", "Action", "Comedy"],
+            "director": "Mike Mitchell",
+            "cast": ["Jack Black", "Awkwafina", "Viola Davis"],
+            "description": "Po is called upon to become the Spiritual Leader of the Valley of Peace, but first he must train a new warrior to take his place as Dragon Warrior.",
+            "trailer": "https://www.youtube.com/watch?v=ZqD_Ju5rJLw",
+            "release_date": "2025-07-05"
+        },
+        {
+            "title": "Mission: Impossible - The Final Reckoning",
+            "poster": "movie10.png",
+            "rating": "PG-13",
+            "genre": ["Action", "Adventure", "Thriller"],
+            "director": "Christopher McQuarrie",
+            "cast": ["Tom Cruise", "Hayley Atwell", "Simon Pegg"],
+            "description": "Ethan Hunt and his IMF team must track down a terrifying new weapon that threatens all of humanity before it falls into the wrong hands.",
+            "trailer": "https://www.youtube.com/watch?v=fsQgc9pCyDU",
+            "release_date": "2025-07-12"
+        }
+    ]
+}
